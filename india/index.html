@@ -40,16 +40,22 @@
 
 <main id="main">
 
-  <section class="intro intro-solo wrap">
+  <section class="intro wrap">
+    <div class="intro-text">
     <h1>RNA-seq analysis and grant writing for Indian labs</h1>
     <div class="intro-body">
       <p class="lede">I'm Samkit Shah, founder of Phylomic, based in Surat. I analyze RNA-seq data for labs and biotech startups, and I write the grant proposals, manuscripts and reviewer responses that come out of it. Every project is quoted and invoiced in rupees.</p>
-      <p>Before I report a result or write a sentence about one, I look at the samples. Most of the problems I find are in the data, not the statistics.</p>
+      <p>Before I report a result or write a sentence about one, I look at the samples. Most of the problems I find are in the data, not the statistics. The figure here is a typical one.</p>
       <p class="intro-links">
         <a class="btn" href="mailto:samkit@phylomic.com?subject=Project%20enquiry%20(India)">Email me about your project</a>
         <a href="../assets/Phylomic_GSE301216_report.pdf">or read a full sample report (PDF, 20 pages)</a>
       </p>
     </div>
+    </div>
+    <figure class="fig">
+        <img src="../assets/fig-acta1-myh1.png" alt="Two panels, Acta1 and Myh1. Fold change in bleomycin versus control under three analyses. Unadjusted, 24 samples: 0.98 and 0.97 times, not significant. Sample exclusion, 17 samples: 0.042 and 0.037 times, adjusted p below 0.001. Covariate adjusted, 24 samples: 0.93 and 0.90 times, not significant." width="944" height="411">
+        <figcaption><b>Figure 5 of the sample report.</b> Dropping the flagged samples (middle of each panel) produced the false drop. Modeling the contamination (right) did not.</figcaption>
+      </figure>
   </section>
 
   <section id="example" class="example" aria-labelledby="example-title">
@@ -61,8 +67,8 @@
         <p><a href="../#example">Read the full example</a></p>
       </div>
       <figure class="fig">
-        <img src="../assets/fig-acta1-myh1.png" alt="Two panels, Acta1 and Myh1. Fold change in bleomycin versus control under three analyses. Unadjusted, 24 samples: 0.98 and 0.97 times, not significant. Sample exclusion, 17 samples: 0.042 and 0.037 times, adjusted p below 0.001. Covariate adjusted, 24 samples: 0.93 and 0.90 times, not significant." width="944" height="411">
-        <figcaption><b>Figure 5 of the sample report.</b> Dropping the flagged samples (middle of each panel) produced the false drop. Modeling the contamination (right) did not.</figcaption>
+        <img src="../assets/fig-muscle-heatmap.png" alt="Heatmap of 13 skeletal muscle and 2 squamous marker genes across all 24 samples, ordered by contamination score. The seven flagged samples on the right show high expression of every marker; the rest are near zero." width="1107" height="512">
+        <figcaption><b>Figure 4 of the sample report.</b> Muscle and squamous marker genes in all 24 samples. The seven flagged samples sit on the right.</figcaption>
       </figure>
     </div>
   </section>
