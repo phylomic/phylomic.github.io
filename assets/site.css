@@ -369,3 +369,9 @@ p, li, figcaption, dd { text-wrap: pretty; }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
 .site-footer a { color: var(--muted); }
 .site-footer a:hover { color: var(--navy); }
+
+/* Writing additions (Nov 2026) */
+.hero-also { margin: 1.75rem 0 0; padding-top: 1.1rem; border-top: 1px solid var(--rule); max-width: 33rem; font-size: 0.97rem; color: var(--muted); }
+.hero-also strong { color: var(--ink); }
+.hero-also a { color: var(--navy); font-weight: 600; }
+.contact-label-next { margin-top: 1.75rem; }
